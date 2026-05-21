@@ -1,0 +1,4 @@
+graphviz>=0.20
+ipykernel>=6.0
+jupyter>=1.0
+pywin32>=306; platform_system == "Windows"
